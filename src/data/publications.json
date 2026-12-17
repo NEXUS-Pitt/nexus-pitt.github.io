@@ -622,6 +622,13 @@
   ],
   "conference": [
       {
+      "authors": "Qiang Zhou, Han-Yi Lin, Jianing Deng, Pan Wang, Yunmei Liu, Tianjin Huang, Qi Zhu, Jingtong Hu",
+      "title": "CausalCache: Aligning Computation with Action in Diffusion Policies",
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "location": "San Francisco, CA, USA",
+      "year": 2027
+      },
+      {
       "authors": "Sri Sai Rakesh Nakkilla, Xiangyu Zhou, Chia-Yin Liu, Raghu Garikapaty, Pi-Cheng Hsiu, Jingtong Hu, Jeff Zhang",
       "title": "ColdLLM: A Runtime Thermal Controller for Sustainable LLM Inference at the Edge",
       "venue": "ACM Resilience, AI and Cyber-Systems (RACS)",
